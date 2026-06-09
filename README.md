@@ -1,6 +1,6 @@
 # AI Companion - 专属AI伴侣
 
-一款纯本地、轻量化、无后端、无账号的 AI Agent 情感陪伴聊天应用。
+
 
 ## ✨ 核心特性
 
@@ -171,4 +171,7 @@ ai_companion/
 
 ## 📄 License
 
-MIT License
+与条款
+
+
+###新手可直接下载Apk
